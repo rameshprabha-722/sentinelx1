@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentinelX - Trading Hub</title>
+    <link rel="stylesheet" href="feature.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="SentinelX Logo">
+        </div>
+        <nav>
+            <ul>
+                
+                <li><a href="about.html">About</a></li>
+                <li><a href="feature.html">Features</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="features">
+        <h2>Why Choose SentinelX?</h2>
+        <div class="features-container">
+            <div class="feature">
+                <img src="images/trading-focus.png" alt="Trading Focus">
+                <h3>Distraction-Free Trading</h3>
+                <p>A professional environment for traders to focus and execute trades seamlessly.</p>
+            </div>
+            <div class="feature">
+                <img src="images/community.png" alt="Community">
+                <h3>Community & Networking</h3>
+                <p>Connect with fellow traders, share insights, and grow together.</p>
+            </div>
+            <div class="feature">
+                <img src="images/tools.png" alt="Trading Tools">
+                <h3>Market Data & Trading Tools</h3>
+                <p>Access premium trading tools, news feeds, and market analytics.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content">
+        <h2>Get in Touch</h2>
+        <p>Interested? Contact us to learn more.</p>
+        <a href="contact.html" class="cta-button">Contact Us</a>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 SentinelX. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const featuresSection = document.querySelector(".features-container");
+    
+            function revealFeatures() {
+                const sectionTop = featuresSection.getBoundingClientRect().top;
+                const triggerPoint = window.innerHeight * 0.8;
+    
+                if (sectionTop < triggerPoint) {
+                    featuresSection.classList.add("show-features");
+                }
+            }
+    
+            window.addEventListener("scroll", revealFeatures);
+            revealFeatures(); // Trigger animation on page load if visible
+        });
+    </script>
+    
+</body>
+</html>
+    

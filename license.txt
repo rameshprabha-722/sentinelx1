@@ -1,0 +1,14 @@
+SentinelX Proprietary License
+Copyright © 2025 SentinelX. All rights reserved.
+
+This software, including all associated files, code, and assets, is the exclusive property of SentinelX.
+
+🔒 Permissions
+You CANNOT copy, modify, distribute, or sell this software without explicit written permission from the owner.
+Any unauthorized use of this software may result in legal action.
+⚠️ Limitations
+This software is provided "as is", with no warranty of any kind.
+SentinelX is not responsible for any damage or loss caused by using this software.
+📩 Contact
+For licensing inquiries, contact: [sentinelx.team@gmail.com/sentinalx.com]
+
